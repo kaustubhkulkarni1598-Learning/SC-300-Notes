@@ -1,0 +1,210 @@
+Implementing and Configuring
+a Microsoft Entra Tenant
+
+Configuring and managing built-in and custom Microsoft Entra roles
+• Recommending when to use administrative units
+• Configuring and managing administrative units
+• Evaluating effective permissions for Microsoft Entra roles
+• Configuring and managing custom domains
+• Configuring company branding settings
+• Configuring tenant-wide settings and properties
+
+----------------------------------------------------
+Creating, Configuring, and
+Managing Microsoft Entra
+Identities
+
+Creating, configuring, and managing users
+• Creating, configuring, and managing groups
+• Managing custom security attributes
+• Automating the management of users and groups by using PowerShell
+• Managing licenses
+• Assigning, modifying, and reporting on licenses
+--------------------------------------------------------
+
+Implementing and Managing
+Identities for External Users
+and Tenants
+
+• Managing external collaboration settings in Microsoft Entra ID
+• Inviting external users, individually or in bulk
+• Managing external user accounts in Microsoft Entra ID
+• Implementing cross-tenant access settings
+• Implementing and managing cross-tenant synchronization
+• Configuring external identity providers
+------------------------------------------------------
+Implementing and Managing
+Hybrid Identity
+
+• Preparing for identity synchronization
+• Implementing and managing Microsoft Entra Connect Sync
+• Implementing and managing Microsoft Entra Connect cloud sync
+• Implementing and managing password hash synchronization
+• Implementing and managing pass-through authentication
+• Implementing and managing seamless single sign-on
+• Migrating from Active Directory Federation Services to other authentication and
+authorization mechanisms
+• Implementing and managing Microsoft Entra Connect Health
+--------------------------------------------------------
+Planning, Implementing, and
+Managing Microsoft Entra User
+Authentication
+
+Planning for authentication
+• Implementing and managing authentication methods
+• Implementing and managing tenant-wide multi-factor authentication (MFA) settings
+• Managing per-user MFA settings
+• Configuring and deploying self-service password reset
+• Implementing and managing Windows Hello for Business
+• Disabling accounts and revoking user sessions
+• Deploying and managing password protection and smart lockout
+• Enabling Microsoft Entra Kerberos authentication for hybrid identities
+• Implementing certificate-based authentication in Microsoft Entra
+-------------------------------------------------------
+
+Planning, Implementing, and
+Managing Microsoft Entra
+Conditional Access
+
+
+• Planning Conditional Access policies
+• Implementing Conditional Access policy assignments
+• Implementing Conditional Access policy controls
+• Implementing session management
+• Implementing device-enforced restrictions
+• Implementing Continuous Access evaluation
+• Creating a Conditional Access policy from a template
+
+----------------------------------------
+
+Managing Risk Using Microsoft
+Entra ID Protection
+
+• Implementing and managing user risk policies
+• Implementing and managing sign-in risk policies
+• Implementing and managing MFA registration policies
+• Monitoring, investigating, and remediating risky users
+• Monitoring, investigating, and remediating risky workload identities
+
+-----------------------------------------------------
+
+Implementing Access
+Management for Azure
+Resources by Using Azure Roles
+
+• Creating custom Azure roles
+• Assigning built-in and custom Azure roles
+• Evaluating effective permissions for a set of Azure roles
+• Assigning Azure roles to enable Microsoft Entra ID login to Azure virtual machines
+• Configuring Azure Key Vault role-based access control (RBAC)
+-----------------------------------------------------
+
+Implementing Global Secure
+Access
+• Deploying GSA clients
+• Deploying Private Access
+• Deploying Internet Access
+• Deploying Internet Access for Microsoft 365
+• Enhancing GSA with Conditional Access
+------------------------------------------------------
+
+Planning and Implementing
+Identities for Applications and
+Azure Workloads
+
+• Selecting appropriate identities for applications and Azure workloads
+• Creating managed identities
+• Assigning a managed identity to an Azure resource
+• Using a managed identity assigned to an Azure resource
+
+-------------------------------------------------------
+Planning, Implementing, and
+Monitoring the Integration of
+Enterprise Applications
+
+• Planning and implementing settings for enterprise applications
+• Assigning appropriate Microsoft Entra roles to users to manage enterprise applications
+• Designing and implementing integration for on-premises apps by using Microsoft Entra
+application proxy
+• Designing and implementing integration for software as a service (SaaS) apps
+• Assigning, classifying, and managing users, groups, and app roles for enterprise applications
+• Configuring and managing user and admin consent
+
+-------------------------------------------------------
+Planning and Implementing
+App Registrations
+
+• Planning for app registrations
+• Creating app registrations
+• Configuring app authentication
+• Configuring API permissions
+• Creating app roles
+------------------------------------------------------
+Managing and Monitoring
+App Access Using Microsoft
+Defender for Cloud Apps
+
+• Configuring and analyzing cloud discovery results by using Defender for Cloud Apps
+• Configuring connected apps
+• Implementing application-enforced restrictions
+• Configuring Conditional Access app control
+• Creating access and session policies in Defender for Cloud Apps
+• Implementing and managing policies for OAuth apps
+• Managing the cloud app catalog
+
+------------------------------------------------------
+
+Planning and Implementing
+Entitlement Management
+
+Planning entitlements
+• Creating and configuring catalogs
+• Creating and configuring access packages
+• Managing access requests
+• Implementing and managing terms of use
+• Managing the lifecycle of external users
+• Configuring and managing connected organizations
+-----------------------------------------------------
+Planning, Implementing, and
+Managing Access Reviews in
+Microsoft Entra
+
+• Planning for access reviews
+• Creating and configuring access reviews
+• Monitoring access review activity
+• Manually responding to access review activity
+
+--------------------------------------------------------
+
+Planning and Implementing
+Privileged Access
+
+• Planning and managing Microsoft Entra roles in PIM
+• Planning and managing Azure resources in PIM
+• Planning and configuring groups managed by PIM
+• Managing the PIM request and approval process
+• Analyzing PIM audit history and reports
+• Creating and managing break-glass accounts
+
+---------------------------------------------------------
+Monitoring Identity Activity
+Using Logs, Workbooks, and
+Reports
+
+• Designing a strategy for monitoring Microsoft Entra
+• Reviewing and analyzing sign-in, audit, and provisioning logs
+• Configuring Diagnostic Settings
+• Monitoring Microsoft Entra by using KQL queries in Log Analytics
+• Using logs, workbooks, and reports to monitor identity activity
+• Monitoring and improving the security posture by using the Identity Secure Score
+-------------------------------------------------
+
+Planning and Implementing
+Microsoft Entra Permissions
+Management
+
+• Onboarding Azure subscriptions to Permissions Management
+• Evaluating and remediating risks relating to Azure identities, resources, and tasks
+• Evaluating and remediating risks relating to Azure’s highly privileged roles
+• Evaluating and remediating risks relating to the Permission Creep Index (PCI)
+• Configuring activity alerts and triggers for Azure subscriptions
